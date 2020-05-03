@@ -27,4 +27,4 @@ Task 3:
 
 Task 4:
 
-![](https://github.com/geetamakineni/DL_ICP6/blob/master/t4.1.png)
+![](https://github.com/geetamakineni/DL_ICP6/blob/master/t4.1.jpg)
