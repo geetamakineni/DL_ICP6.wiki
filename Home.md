@@ -9,3 +9,15 @@ Geetanjali Makineni- Class Id:13
 Akhil Teja Kanugolu- Class Id:11
 
 Task 1:
+
+![](https://github.com/geetamakineni/DL_ICP6/blob/master/t1.1.png)
+![](https://github.com/geetamakineni/DL_ICP6/blob/master/t1.2.png)
+
+Task 2:
+
+![](https://github.com/geetamakineni/DL_ICP6/blob/master/t2.1.png)
+![](https://github.com/geetamakineni/DL_ICP6/blob/master/t2.2.png)
+
+Task 3:
+
+Task 4:
